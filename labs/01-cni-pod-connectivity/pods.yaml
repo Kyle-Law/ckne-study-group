@@ -1,0 +1,27 @@
+# Two netshoot pods pinned to different worker nodes,
+# so traffic between them has to cross nodes.
+apiVersion: v1
+kind: Pod
+metadata:
+  name: pod-a
+  labels:
+    app: lab01
+spec:
+  nodeName: ckne-lab01-worker
+  containers:
+    - name: netshoot
+      image: nicolaka/netshoot
+      command: ["sleep", "infinity"]
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: pod-b
+  labels:
+    app: lab01
+spec:
+  nodeName: ckne-lab01-worker2
+  containers:
+    - name: netshoot
+      image: nicolaka/netshoot
+      command: ["sleep", "infinity"]
