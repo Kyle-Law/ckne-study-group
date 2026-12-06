@@ -1,6 +1,6 @@
 # Syllabus: 10 weeks + kickoff
 
-**Cohort start:** <START-DATE, e.g. Mon 12 Jan 2027>
+**Cohort start:** Mon 12 Jan 2027
 **Pace:** about 4–6 hours a week (reading + lab)
 
 Weeks follow the official CKNE domains. The two 25% domains get the most time.

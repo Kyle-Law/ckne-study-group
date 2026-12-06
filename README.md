@@ -4,7 +4,7 @@ A **free, community-run** study group for the **Certified Kubernetes Network Eng
 
 We study asynchronously from this repo, talk in [GitHub Discussions](../../discussions), get a regular email, and meet live once a month.
 
-> 📝 **Join:** fill in the [sign-up form](<SIGNUP-FORM-LINK>). You'll get the mailing list and live-session invites.
+> 📝 **Join:** introduce yourself in [Discussions](../../discussions). A sign-up form for the mailing list and live-session invites is coming soon.
 
 ---
 
@@ -64,7 +64,7 @@ Always check the [official exam page](https://training.linuxfoundation.org/certi
 
 ## Organizers
 
-- <YOUR-NAME> ([LinkedIn](<YOUR-LINKEDIN>))
+- Kyle Law ([@Kyle-Law](https://github.com/Kyle-Law), [LinkedIn](https://www.linkedin.com/in/kyle-lawzhunkhing/))
 - *Want to help? Open a Discussion or reach out.*
 
 ---
